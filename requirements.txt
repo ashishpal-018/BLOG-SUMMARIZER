@@ -1,0 +1,7 @@
+crewai
+crewai-tools
+langchain_ollama
+streamlit
+python-dotenv
+firecrawl
+elevenlabs
